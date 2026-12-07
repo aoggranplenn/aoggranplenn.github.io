@@ -6,7 +6,24 @@
   <title>Équipe de gouvernance | AOG</title>
   <meta name="description" content="Les membres de l’équipe de gouvernance de l’AOG, leurs fonctions et leurs coordonnées." />
   <link rel="icon" href="../assets/images/logo-aog.jpg" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261207-2" />
+  <style>
+    .governance { padding: clamp(32px, 5vw, 72px) 0; background: #f5f8f2; }
+    .governance h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.1; color: var(--green-900, #214f12); margin: 0 0 32px; }
+    .member-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px; }
+    .member { display: flex; align-items: center; gap: 16px; padding: 20px; border: 1px solid #d6e2d0; border-radius: 16px; background: white; }
+    .member .portrait { width: 96px; height: 128px; object-fit: contain; background: #f3f5f0; border-radius: 8px; flex: none; }
+    .member h2 { font-size: 1.2rem; line-height: 1.25; color: var(--green-900, #214f12); margin: 0; }
+    .member p { margin: 6px 0; }
+    .member a { color: var(--green-900, #214f12); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+    .member.pending { background: transparent; }
+    .member > div { min-width: 0; overflow-wrap: anywhere; }
+    @media (max-width: 360px) {
+      .member { padding: 12px; gap: 12px; }
+      .member .portrait { width: 76px; height: 102px; }
+      .member a { white-space: normal; }
+    }
+  </style>
 </head>
 <body>
 <header class="site-header">
@@ -27,31 +44,31 @@
     <h1>Équipe de gouvernance</h1>
     <div class="member-grid">
       <article class="member">
-        <img class="portrait" src="../assets/photos_responsables/Eclesias_GUERISMA.jpeg" alt="Eclesias Guerisma" loading="lazy" />
+        <img class="portrait" width="96" height="128" src="../assets/photos_responsables/Eclesias_GUERISMA.jpeg" alt="Eclesias Guerisma" loading="lazy" />
         <div><h2>Eclesias Guerisma</h2><p>Coordinateur</p><a href="tel:+50931653932">+509 3165 3932</a></div>
       </article>
       <article class="member">
-        <img class="portrait" src="../assets/photos_responsables/Luc_ARCHELUS.jpeg" alt="Luc Archelus" loading="lazy" />
+        <img class="portrait" width="96" height="128" src="../assets/photos_responsables/Luc_ARCHELUS.jpeg" alt="Luc Archelus" loading="lazy" />
         <div><h2>Luc Archelus</h2><p>Coordinateur adjoint</p><a href="tel:+50932654187">+509 3265 4187</a></div>
       </article>
       <article class="member">
-        <img class="portrait" src="../assets/photos_responsables/Emius_PHENELUS.jpeg" alt="Emius Phénélus" loading="lazy" />
+        <img class="portrait" width="96" height="128" src="../assets/photos_responsables/Emius_PHENELUS.jpeg" alt="Emius Phénélus" loading="lazy" />
         <div><h2>Emius Phénélus</h2><p>Secrétaire</p><a href="tel:+50941709877">+509 4170 9877</a></div>
       </article>
       <article class="member">
-        <img class="portrait" src="../assets/photos_responsables/Apredieu_SAUL.jpeg" alt="Apredieu Saül" loading="lazy" />
+        <img class="portrait" width="96" height="128" src="../assets/photos_responsables/Apredieu_SAUL.jpeg" alt="Apredieu Saül" loading="lazy" />
         <div><h2>Apredieu Saül</h2><p>Délégué</p><a href="tel:+50955197415">+509 5519 7415</a></div>
       </article>
       <article class="member">
-        <img class="portrait" src="../assets/photos_responsables/Gaston_JEAN.jpeg" alt="Gaston Jean" loading="lazy" />
+        <img class="portrait" width="96" height="128" src="../assets/photos_responsables/Gaston_JEAN.jpeg" alt="Gaston Jean" loading="lazy" />
         <div><h2>Gaston Jean</h2><p>Membre fondateur et responsable des relations publiques</p></div>
       </article>
       <article class="member">
-        <img class="portrait" src="../assets/photos_responsables/Henri_PHANOR.jpeg" alt="Henry Phanor" loading="lazy" />
+        <img class="portrait" width="96" height="128" src="../assets/photos_responsables/Henri_PHANOR.jpeg" alt="Henry Phanor" loading="lazy" />
         <div><h2>Henry Phanor</h2><p>Délégué</p><a href="tel:+50956177439">+509 5617 7439</a></div>
       </article>
       <article class="member">
-        <img class="portrait" src="../assets/photos_responsables/Audalbert_NORVILUS.jpeg" alt="Audalbert Norvilus" loading="lazy" />
+        <img class="portrait" width="96" height="128" src="../assets/photos_responsables/Audalbert_NORVILUS.jpeg" alt="Audalbert Norvilus" loading="lazy" />
         <div><h2>Audalbert Norvilus</h2><p>Responsable de la commission d’appui technique</p><a href="tel:+50933223300">+509 3322 3300</a></div>
       </article>
       <article class="member pending"><div><h2>Conseiller 1</h2><p>Informations à venir</p></div></article>
