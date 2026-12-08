@@ -4,9 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Galerie | AOG</title>
-  <meta name="description" content="Galerie des actions de l’AOG." />
+  <meta name="description" content="Découvrez les activités de l’AOG en photos, de la vie associative aux projets agricoles, éducatifs et environnementaux.">
   <link rel="icon" href="../assets/images/logo-aog.jpg" />
   <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/activites/activites.css">
+  <script defer src="../assets/activites/activites.js"></script>
 </head>
 <body>
 <header class="site-header">
@@ -17,37 +19,169 @@
     </a>
     <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Ouvrir ou fermer le menu" />
     <label for="menu-toggle" class="menu-button"><span></span><span></span><span></span></label>
-    <ul class="nav-links"><li><a href="../index.html">Accueil</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="gouvernance.html">Équipe de gouvernance</a></li><li><a href="missions.html">Missions</a></li><li><a href="projets.html">Projets</a></li><li><a href="galerie.html" class="active">Galerie</a></li><li><a href="adhesion.html" class="nav-cta">Adhérer</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <ul class="nav-links"><li><a href="../index.html">Accueil</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="gouvernance.html">Équipe de gouvernance</a></li><li><a href="missions.html">Missions</a></li><li><a href="projets.html">Projets</a></li><li><a href="galerie.html" class="active" aria-current="page">Galerie</a></li><li><a href="adhesion.html" class="nav-cta">Adhérer</a></li><li><a href="contact.html">Contact</a></li></ul>
   </nav>
 </header>
-    
-<main>
-<section class="page-hero">
-     
-    <div class="page-hero-banner"> 
-    <img src="../assets/images/aog_acceuil.jpg" alt="Activité communautaire de l’AOG" />
-    <div class="page-hero-overlay">
-      <p class="eyebrow">Ansanm nou ka fè tout bagay</p>
-        <h1>Galerie</h1>
+<main class="ap-main">
+  <div class="ap-heading">
+    <div class="container">
+      <p class="ap-kicker">Galerie de l’AOG</p>
+      <h1>Grande Plaine en images</h1>
+      
     </div>
   </div>
-    
-    <div class="container">
-        <p class="eyebrow">Mémoire des actions</p>
-        <p>Cette page presente les photos des activités de l’AOG : assemblées, formations, reforestation, projets agricoles, activités culturelles et actions communautaires.</p>
+  <div class="container ap-body">
+    <div class="ap-filters" role="group" aria-label="Filtrer les photos par album" hidden>
+      <button type="button" aria-pressed="true" data-filter="tous">Toutes les photos</button>
+      <button type="button" aria-pressed="false" data-filter="agriculture">Agriculture</button>
+      <button type="button" aria-pressed="false" data-filter="environnement">Environnement</button>
+      <button type="button" aria-pressed="false" data-filter="formation">Formation</button>
+      <button type="button" aria-pressed="false" data-filter="energie">Énergie</button>
+      <button type="button" aria-pressed="false" data-filter="vie-associative">Vie associative</button>
     </div>
-    
-</section>
-<section class="section">
-    <div class="container gallery-grid"><div class="gallery-placeholder">Assemblée générale annuelle<br><small>Dernier week-end d’août</small></div><div class="gallery-placeholder">Reforestation<br><small>100 lots boisés visés</small></div><div class="gallery-placeholder">Formation des jeunes<br><small>Relève communautaire</small></div><div class="gallery-placeholder">Écoles vertes AOG<br><small>Éducation et environnement</small></div><div class="gallery-placeholder">Irrigation solaire<br><small>Agriculture durable</small></div><div class="gallery-placeholder">Centre culturel<br><small>Lecture, musique, métiers</small></div>
+    <p class="ap-sr" role="status" id="ap-count"></p>
+    <div class="ap-grid">
+      <figure data-topic="vie-associative">
+        <a class="ap-picture" href="../assets/images/konbit_3.jpg" aria-label="Agrandir la photo · Rencontre en plein air à Grande Plaine">
+          <img src="../assets/images/konbit_3.jpg" alt="Rencontre en plein air à Grande Plaine" width="2048" height="1536" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Rencontre en plein air à Grande Plaine</figcaption>
+      </figure>
+      <figure data-topic="agriculture">
+        <a class="ap-picture" href="../assets/images/agri_1.jpg" aria-label="Agrandir la photo · Jeunes plants en pépinière">
+          <img src="../assets/images/agri_1.jpg" alt="Jeunes plants en pépinière" width="2048" height="1536" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Jeunes plants en pépinière</figcaption>
+      </figure>
+      <figure data-topic="formation">
+        <a class="ap-picture" href="../assets/images/mizik_1.jpg" aria-label="Agrandir la photo · Pratique musicale en groupe">
+          <img src="../assets/images/mizik_1.jpg" alt="Pratique musicale en groupe" width="2048" height="1536" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Pratique musicale en groupe</figcaption>
+      </figure>
+      <figure data-topic="agriculture">
+        <a class="ap-picture" href="../assets/images/elvaj_1.jpg" aria-label="Agrandir la photo · Élevage caprin">
+          <img src="../assets/images/elvaj_1.jpg" alt="Élevage caprin" width="2000" height="1500" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Élevage caprin</figcaption>
+      </figure>
+      <figure data-topic="formation">
+        <a class="ap-picture" href="../assets/images/fomasyon.jpg" aria-label="Agrandir la photo · Séance de formation collective">
+          <img src="../assets/images/fomasyon.jpg" alt="Séance de formation collective" width="1000" height="750" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Séance de formation collective</figcaption>
+      </figure>
+      <figure data-topic="environnement">
+        <a class="ap-picture" href="../assets/images/rebwazman_2.jpg" aria-label="Agrandir la photo · Préparation des plants pour le reboisement">
+          <img src="../assets/images/rebwazman_2.jpg" alt="Préparation des plants pour le reboisement" width="960" height="720" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Préparation des plants pour le reboisement</figcaption>
+      </figure>
+      <figure data-topic="energie">
+        <a class="ap-picture" href="../assets/images/energie_2.jpg" aria-label="Agrandir la photo · Panneaux photovoltaïques">
+          <img src="../assets/images/energie_2.jpg" alt="Panneaux photovoltaïques" width="774" height="1032" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Panneaux photovoltaïques</figcaption>
+      </figure>
+      <figure data-topic="agriculture">
+        <a class="ap-picture" href="../assets/images/jaden_4.jpg" aria-label="Agrandir la photo · Culture de choux">
+          <img src="../assets/images/jaden_4.jpg" alt="Culture de choux" width="1040" height="780" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Culture de choux</figcaption>
+      </figure>
+      <figure data-topic="vie-associative">
+        <a class="ap-picture" href="../assets/images/konbit_1.jpg" aria-label="Agrandir la photo · Konbit au jardin">
+          <img src="../assets/images/konbit_1.jpg" alt="Konbit au jardin" width="756" height="1008" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Konbit au jardin</figcaption>
+      </figure>
+      <figure data-topic="energie">
+        <a class="ap-picture" href="../assets/images/energie_1.jpg" aria-label="Agrandir la photo · Batteries et installation électrique">
+          <img src="../assets/images/energie_1.jpg" alt="Batteries et installation électrique" width="2048" height="1440" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Batteries et installation électrique</figcaption>
+      </figure>
+      <figure data-topic="environnement">
+        <a class="ap-picture" href="../assets/images/rebwazman.jpg" aria-label="Agrandir la photo · Plantation d’arbres">
+          <img src="../assets/images/rebwazman.jpg" alt="Plantation d’arbres" width="640" height="480" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Plantation d’arbres</figcaption>
+      </figure>
+      <figure data-topic="agriculture">
+        <a class="ap-picture" href="../assets/images/ponp_dle.jpg" aria-label="Agrandir la photo · Pompe et équipement d’irrigation">
+          <img src="../assets/images/ponp_dle.jpg" alt="Pompe et équipement d’irrigation" width="750" height="1000" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Pompe et équipement d’irrigation</figcaption>
+      </figure>
+      <figure data-topic="vie-associative">
+        <a class="ap-picture" href="../assets/images/konbit_2.jpg" aria-label="Agrandir la photo · Activité communautaire">
+          <img src="../assets/images/konbit_2.jpg" alt="Activité communautaire" width="2048" height="1536" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Activité communautaire</figcaption>
+      </figure>
+      <figure data-topic="agriculture">
+        <a class="ap-picture" href="../assets/images/jaden_3.jpg" aria-label="Agrandir la photo · Parcelles cultivées">
+          <img src="../assets/images/jaden_3.jpg" alt="Parcelles cultivées" width="1152" height="518" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Parcelles cultivées</figcaption>
+      </figure>
+      <figure data-topic="agriculture">
+        <a class="ap-picture" href="../assets/images/poulaye_1.jpg" aria-label="Agrandir la photo · Élevage de volailles">
+          <img src="../assets/images/poulaye_1.jpg" alt="Élevage de volailles" width="1080" height="607" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Élevage de volailles</figcaption>
+      </figure>
+      <figure data-topic="energie">
+        <a class="ap-picture" href="../assets/images/engergie_3.jpg" aria-label="Agrandir la photo · Équipements de conversion solaire">
+          <img src="../assets/images/engergie_3.jpg" alt="Équipements de conversion solaire" width="1032" height="774" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Équipements de conversion solaire</figcaption>
+      </figure>
+      <figure data-topic="formation">
+        <a class="ap-picture" href="../assets/images/informatique_outiles.jpg" aria-label="Agrandir la photo · Matériel informatique">
+          <img src="../assets/images/informatique_outiles.jpg" alt="Matériel informatique" width="810" height="1080" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Matériel informatique</figcaption>
+      </figure>
+      <figure data-topic="vie-associative">
+        <a class="ap-picture" href="../assets/images/alimentaire.jpg" aria-label="Agrandir la photo · Mobilisation pour la sécurité alimentaire">
+          <img src="../assets/images/alimentaire.jpg" alt="Mobilisation pour la sécurité alimentaire" width="1008" height="756" loading="lazy" decoding="async">
+          <span class="ap-enlarge" aria-hidden="true">+</span>
+        </a>
+        <figcaption>Mobilisation pour la sécurité alimentaire</figcaption>
+      </figure>
     </div>
-    </section>
-    
-<!-- <section class="section section-light"><div class="container"><p class="notice">Pour compléter cette page, place les photos dans le dossier <strong>assets/images/</strong>, puis remplace chaque bloc par une balise image, par exemple : <code>&lt;img src="../assets/images/nom-photo.jpg" alt="Description de la photo"&gt;</code>.</p></div></section> -->
-    
+  </div>
+  <dialog class="ap-viewer" aria-label="Photo agrandie" aria-describedby="ap-caption">
+    <button class="ap-close" type="button" aria-label="Fermer" autofocus>×</button>
+    <img class="ap-large" alt="">
+    <div class="ap-controls">
+      <button type="button" data-step="-1" aria-label="Photo précédente">←</button>
+      <div aria-live="polite">
+        <p id="ap-caption"></p>
+        <span id="ap-position"></span>
+      </div>
+      <button type="button" data-step="1" aria-label="Photo suivante">→</button>
+    </div>
+  </dialog>
 </main>
-    
-    
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>

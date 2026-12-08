@@ -113,10 +113,13 @@ textarea { min-height: 150px; resize: vertical; }
 .site-footer p { color: #dfeeda; }
 .copyright { text-align: center; border-top: 1px solid rgba(255,255,255,.12); margin: 28px auto 0; padding-top: 18px; width: min(92%, var(--container)); }
 
-@media (max-width: 900px) {
+@media (max-width: 1160px) {
   .menu-button { display: block; }
   .nav-links { position: absolute; left: 4%; right: 4%; top: 82px; display: none; flex-direction: column; align-items: stretch; padding: 18px; background: var(--white); border-radius: 18px; box-shadow: var(--shadow); }
   .menu-toggle:checked ~ .nav-links { display: flex; }
+  .nav-links { max-height: calc(100dvh - 82px); overflow-y: auto; }
+}
+@media (max-width: 900px) {
   .hero-grid, .split, .content-grid, .footer-grid { grid-template-columns: 1fr; }
   .cards-grid, .news-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .callout { align-items: flex-start; flex-direction: column; }
@@ -319,3 +322,14 @@ textarea { min-height: 150px; resize: vertical; }
 .footer-mini { margin-top: 8px; font-size: .92rem; }
 @media (max-width: 900px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } .program-table { display: block; overflow-x: auto; } }
 @media (max-width: 620px) { .stats-grid { grid-template-columns: 1fr; } }
+
+.nav-links a { display: block; white-space: nowrap; padding-inline: 10px; }
+.governance { padding: clamp(32px, 5vw, 72px) 0; background: #f5f8f2; }
+.governance h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.1; color: var(--green-900); margin: 0 0 32px; }
+.member-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px; }
+.member { display: flex; align-items: center; gap: 16px; padding: 20px; border: 1px solid #d6e2d0; border-radius: 16px; background: white; }
+.member .portrait { width: 96px; height: 128px; object-fit: contain; background: #f3f5f0; border-radius: 8px; flex: none; }
+.member h2 { font-size: 1.2rem; line-height: 1.25; color: var(--green-900); margin: 0; }
+.member p { margin: 6px 0; }
+.member a { color: var(--green-900); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.member.pending { background: transparent; }
